@@ -1,0 +1,11 @@
+Origin,Destination,SortBy
+Dallas,Houston,T
+Chicago,Dallas,C
+New York,Los Angeles,T
+Miami,Seattle,C
+Austin,Boston,T
+Denver,Miami,C
+San Francisco,New York,T
+Las Vegas,Atlanta,C
+Portland,Philadelphia,T
+Phoenix,Detroit,C

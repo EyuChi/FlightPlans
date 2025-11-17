@@ -1,0 +1,62 @@
+Origin,Destination,Cost,Time
+Dallas,Austin,98,47
+Dallas,Houston,101,51
+Dallas,Chicago,245,180
+Dallas,New York,320,210
+Dallas,Los Angeles,198,165
+Dallas,Miami,285,195
+Dallas,Denver,165,120
+Austin,Houston,95,39
+Austin,Chicago,144,192
+Austin,San Antonio,45,25
+Austin,Phoenix,189,135
+Houston,Miami,198,150
+Houston,Chicago,215,165
+Houston,New York,295,195
+Houston,Denver,245,165
+Chicago,New York,185,120
+Chicago,Denver,198,135
+Chicago,Minneapolis,115,75
+Chicago,Detroit,95,60
+New York,Boston,125,65
+New York,Miami,275,180
+New York,Los Angeles,425,330
+Los Angeles,San Francisco,105,75
+Los Angeles,Phoenix,98,65
+Los Angeles,Las Vegas,75,50
+San Francisco,Seattle,145,105
+Seattle,Portland,89,55
+Denver,Las Vegas,125,90
+Denver,Phoenix,135,85
+Miami,Atlanta,145,95
+Atlanta,Charlotte,98,70
+Phoenix,Las Vegas,89,55
+Boston,Philadelphia,98,60
+Philadelphia,Washington,85,45
+Minneapolis,Milwaukee,78,50
+Detroit,Cleveland,72,40
+San Antonio,El Paso,125,80
+Portland,San Francisco,165,115
+Las Vegas,San Diego,85,60
+San Diego,Los Angeles,72,45
+Dallas,San Antonio,122,70
+Austin,El Paso,165,105
+Houston,San Antonio,89,50
+Chicago,Milwaukee,85,50
+New York,Philadelphia,95,55
+Los Angeles,San Diego,89,50
+San Francisco,Sacramento,75,40
+Seattle,Vancouver,98,60
+Denver,Salt Lake City,125,80
+Miami,Orlando,105,60
+Atlanta,Nashville,98,65
+Phoenix,Tucson,72,35
+Boston,New York,135,70
+Philadelphia,Baltimore,65,30
+Minneapolis,Chicago,105,65
+Detroit,Chicago,92,55
+San Antonio,Austin,52,30
+Portland,Seattle,95,60
+Las Vegas,Phoenix,98,60
+San Diego,Phoenix,125,75
+Charlotte,Raleigh,78,40
